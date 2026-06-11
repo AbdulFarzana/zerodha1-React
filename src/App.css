@@ -1,0 +1,14 @@
+.signupBtn {
+  background: #1671e2;
+  border: 1px solid #387ed1;
+  color: white;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 4px;
+}
+
+.signupBtn:hover {
+  background: black;
+  color: white;
+}
